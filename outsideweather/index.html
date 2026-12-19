@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바깥날씨 - 산책·빨래·캠핑 야외활동 점수 날씨 앱</title>
+<meta name="description" content="오늘 산책해도 될지, 빨래를 널어도 될지 점수로 알려 주는 날씨 앱. 기상청·에어코리아 자료로 미세먼지, 자외선, 비 오는 시간, 기상특보와 10일 야외활동 점수를 보여 줘요.">
+<link rel="canonical" href="https://nyxcraft.co.kr/outsideweather/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nyxcraft">
+<meta property="og:title" content="바깥날씨 - 산책·빨래·캠핑 야외활동 점수 날씨 앱">
+<meta property="og:description" content="오늘 산책해도 될지, 빨래를 널어도 될지 점수로 알려 주는 날씨 앱. 기상청·에어코리아 자료로 미세먼지, 자외선, 비 오는 시간, 기상특보와 10일 야외활동 점수를 보여 줘요.">
+<meta property="og:url" content="https://nyxcraft.co.kr/outsideweather/">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/Xx5uxTxFGIb8Pnchp7FFs2U3N_JgrfBDCwJDG8TMotjK1lZDJKXW1maPQKmUbP8QiPkMAe4dAl7PAGOIgkYOjA=w512">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="https://play-lh.googleusercontent.com/Xx5uxTxFGIb8Pnchp7FFs2U3N_JgrfBDCwJDG8TMotjK1lZDJKXW1maPQKmUbP8QiPkMAe4dAl7PAGOIgkYOjA=w64">
+<style>
+  :root { --bg:#faf8f5; --card:#fff; --text:#2b2a33; --muted:#6d6b78; --accent:#5b4b8a; --line:#e8e4ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#15141c; --card:#1f1d29; --text:#ece9f3; --muted:#a6a2b4; --accent:#b3a4e6; --line:#2e2b3b; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.65; word-break:keep-all; overflow-wrap:break-word; }
+  main { max-width:720px; margin:0 auto; padding:16px 16px 32px; }
+  nav.crumb { font-size:13px; color:var(--muted); margin-bottom:16px; }
+  nav.crumb a { color:var(--accent); text-decoration:none; }
+  .head { display:flex; gap:16px; align-items:center; margin-bottom:12px; }
+  .head img { width:84px; height:84px; border-radius:20px; flex:none; border:1px solid var(--line); }
+  h1 { font-size:24px; line-height:1.35; margin:0; letter-spacing:-0.3px; }
+  .cat { color:var(--muted); font-size:14px; margin:4px 0 0; }
+  .lead { font-size:16px; }
+  h2 { font-size:19px; margin:32px 0 10px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:700; font-size:15px; background:var(--accent); color:#fff; }
+  @media (prefers-color-scheme: dark) { .btn { color:#15141c; } }
+  .shots { display:flex; gap:10px; overflow-x:auto; padding-bottom:6px; scroll-snap-type:x mandatory; }
+  .shots img { height:360px; width:auto; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; flex:none; background:var(--card); }
+  .feat { display:grid; gap:10px; }
+  .feat section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .feat h3 { margin:0 0 4px; font-size:16px; }
+  .feat p { margin:0; color:var(--muted); font-size:15px; }
+  ul.guide { padding-left:20px; } ul.guide li { margin-bottom:8px; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:8px; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { margin:8px 0 0; color:var(--muted); }
+  .en { color:var(--muted); font-size:14px; }
+  .others { display:flex; flex-wrap:wrap; gap:8px; }
+  .others a { border:1px solid var(--line); border-radius:999px; padding:6px 12px; text-decoration:none; color:var(--text); font-size:14px; background:var(--card); }
+  footer { color:var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:36px; padding-top:12px; }
+  footer a { color:var(--accent); }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "바깥날씨", "alternateName": "Outside Weather", "operatingSystem": "Android", "applicationCategory": "WeatherApplication", "description": "오늘 산책해도 될지, 빨래를 널어도 될지 점수로 알려 주는 날씨 앱. 기상청·에어코리아 자료로 미세먼지, 자외선, 비 오는 시간, 기상특보와 10일 야외활동 점수를 보여 줘요.", "url": "https://nyxcraft.co.kr/outsideweather/", "image": "https://play-lh.googleusercontent.com/Xx5uxTxFGIb8Pnchp7FFs2U3N_JgrfBDCwJDG8TMotjK1lZDJKXW1maPQKmUbP8QiPkMAe4dAl7PAGOIgkYOjA=w512", "installUrl": "https://play.google.com/store/apps/details?id=com.nyxcraft.outsideweather", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "Nyxcraft", "url": "https://nyxcraft.co.kr/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "날씨 자료는 어디서 가져오나요?", "acceptedAnswer": {"@type": "Answer", "text": "기상청, 에어코리아, 한국천문연구원의 공개 자료를 사용해요. 바깥날씨는 이 기관들의 공식 앱이 아니며 제휴 관계도 없어요. 안전과 관련된 결정은 기관의 공식 발표도 함께 확인해 주세요."}}, {"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네, Google Play에서 무료로 받을 수 있어요."}}, {"@type": "Question", "name": "미세먼지와 자외선도 점수에 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "가까운 날짜의 점수에는 바람, 미세먼지, 자외선이 반영돼요. 먼 날짜의 예상 점수에는 반영되지 않아요."}}, {"@type": "Question", "name": "아이폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "지금은 안드로이드(Google Play)용으로 제공하고 있어요. 토스 앱 안에서는 같은 기능을 담은 미니앱 '날씨날씨'를 쓸 수 있어요."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nyxcraft", "item": "https://nyxcraft.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "바깥날씨", "item": "https://nyxcraft.co.kr/outsideweather/"}]}]</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZYHGW5R08"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NZYHGW5R08');
+</script>
+</head>
+<body>
+<main>
+  <nav class="crumb"><a href="../">Nyxcraft</a> › 바깥날씨</nav>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/Xx5uxTxFGIb8Pnchp7FFs2U3N_JgrfBDCwJDG8TMotjK1lZDJKXW1maPQKmUbP8QiPkMAe4dAl7PAGOIgkYOjA=w168" width="84" height="84" alt="바깥날씨 앱 아이콘">
+    <div>
+      <h1>바깥날씨: 나가기 전에 보는 야외활동 점수 날씨 앱</h1>
+      <p class="cat">날씨 앱 · Android · 무료</p>
+    </div>
+  </div>
+  <p class="lead">&quot;오늘 산책 나가도 될까?&quot;, &quot;빨래 널어도 될까?&quot;, &quot;주말 캠핑 괜찮을까?&quot; 바깥날씨는 기온, 비, 바람, 미세먼지, 자외선을 한꺼번에 따져서 15가지 야외활동마다 점수와 이유, 추천 시간을 알려 주는 날씨 앱이에요.</p>
+  <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.nyxcraft.outsideweather&amp;hl=ko">Google Play에서 무료로 받기</a></p>
+
+  <h2>스크린샷</h2>
+  <div class="shots">
+    <img src="https://play-lh.googleusercontent.com/DdNAv4azsUuuxiA8kbHiDpuJn1Ng0ACPCc65oURA9ximGAAR8bhoUI_2Z3EpMl5N81HT9v7YC_IccHhA_V9Q=w360" loading="lazy" alt="바깥날씨 스크린샷 1" height="360">
+    <img src="https://play-lh.googleusercontent.com/phjW3GZpF0JcSZRIYyskFyQ-2jesH_g91bNca_cC-ggk4TOWKsAmM7d9aLhHBzm6fvtYY1alfWG9eV1SQgxdAQ=w360" loading="lazy" alt="바깥날씨 스크린샷 2" height="360">
+    <img src="https://play-lh.googleusercontent.com/asz0Iclx_1WNCPkWGve2Ik0Zk0O3nCK7Fe_dzm59wueBzL6OGVHc0nNszZQaYbFP7ZMR_Ryli9M-3GQ4RKUBrgY=w360" loading="lazy" alt="바깥날씨 스크린샷 3" height="360">
+    <img src="https://play-lh.googleusercontent.com/avn-pOe9rPoo1vI48ToL63_hAPQqeIrmjLTezm5-1pCzkSoZD59yPMvb-RC12oqx_kI6r3Vw_KPOvPNqugPW3g=w360" loading="lazy" alt="바깥날씨 스크린샷 4" height="360">
+  </div>
+
+  <h2>주요 기능</h2>
+  <div class="feat">
+    <section><h3>15가지 야외활동 점수</h3><p>일상(산책, 환기, 빨래, 세차), 스포츠(러닝, 자전거, 등산, 골프), 레저(낚시, 캠핑, 피크닉, 텃밭), 반려동물(강아지 산책, 애견 운동장, 동반 나들이)까지. 활동마다 점수와 그 이유, 가장 좋은 시간을 알려 주고, 자주 보는 활동만 골라 볼 수 있어요.</p></section>
+    <section><h3>10일 야외활동 점수</h3><p>날짜별 점수를 미리 보고 주말 나들이나 캠핑 계획을 세워 보세요. 먼 날짜는 중기예보로 계산한 예상 점수예요.</p></section>
+    <section><h3>날씨를 한눈에</h3><p>현재 기온, 체감온도, 습도, 일출·일몰, 어제와 기온 비교, 시간별·10일 예보, 미세먼지와 자외선, 비 오는 시간에 맞춘 우산 안내를 한 화면에서 봐요.</p></section>
+    <section><h3>기상특보·비 소식 알림</h3><p>내 지역과 관심 지역에 기상특보가 나오거나 곧 비가 올 때 알림으로 알려 드려요.</p></section>
+    <section><h3>홈 화면 위젯</h3><p>앱을 열지 않아도 크기별 위젯으로 날씨를 확인하고, 위젯 배경도 고를 수 있어요.</p></section>
+    <section><h3>오늘 뭐 먹지</h3><p>식사 메뉴가 고민될 때 룰렛을 돌려 보세요.</p></section>
+  </div>
+
+  <h2>이럴 때 써 보세요</h2>
+  <ul class="guide">
+    <li><b>출근 전</b>: 비 오는 시간과 우산 안내를 보고, 옷차림 팁으로 겉옷을 정해요.</li>
+    <li><b>빨래하는 날</b>: '빨래' 점수와 추천 시간을 보고 해가 좋고 비 소식이 없는 시간에 널어요.</li>
+    <li><b>강아지 산책</b>: 기온, 미세먼지, 자외선을 함께 따진 '강아지 산책' 점수로 산책 시간을 골라요.</li>
+    <li><b>주말 캠핑·등산</b>: 10일 야외활동 점수로 날짜를 미리 비교해 보세요.</li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <details><summary>날씨 자료는 어디서 가져오나요?</summary><p>기상청, 에어코리아, 한국천문연구원의 공개 자료를 사용해요. 바깥날씨는 이 기관들의 공식 앱이 아니며 제휴 관계도 없어요. 안전과 관련된 결정은 기관의 공식 발표도 함께 확인해 주세요.</p></details>
+  <details><summary>무료인가요?</summary><p>네, Google Play에서 무료로 받을 수 있어요.</p></details>
+  <details><summary>미세먼지와 자외선도 점수에 들어가나요?</summary><p>가까운 날짜의 점수에는 바람, 미세먼지, 자외선이 반영돼요. 먼 날짜의 예상 점수에는 반영되지 않아요.</p></details>
+  <details><summary>아이폰에서도 쓸 수 있나요?</summary><p>지금은 안드로이드(Google Play)용으로 제공하고 있어요. 토스 앱 안에서는 같은 기능을 담은 미니앱 &#x27;날씨날씨&#x27;를 쓸 수 있어요.</p></details>
+
+  <p style="margin-top:24px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nyxcraft.outsideweather&amp;hl=ko">바깥날씨 설치하기</a></p>
+
+  <h2 lang="en">Outside Weather</h2>
+  <p class="en" lang="en">Outside Weather rates how good today is for 15 outdoor activities, from walking the dog and doing laundry to running, hiking and camping, using official data from the Korea Meteorological Administration and AirKorea. Hourly and 10-day forecasts, fine dust, UV, weather warnings and home screen widgets. <a href="https://play.google.com/store/apps/details?id=com.nyxcraft.outsideweather&amp;hl=en">Get it on Google Play</a></p>
+
+  <h2>Nyxcraft의 다른 앱</h2>
+  <div class="others">
+    <a href="../yipdoku/">Yipdoku</a>
+    <a href="../star-bricks/">별빛 벽돌깨기</a>
+    <a href="../todaysmind/">위로명언 - 오늘의 마음</a>
+    <a href="../immunecombat/">면역 특공대</a>
+  </div>
+
+  <footer>
+    <p><a href="../">Nyxcraft</a> · <a href="../outsideweather/privacy.html">개인정보처리방침</a> · 문의 <a href="mailto:contact@nyxcraft.co.kr">contact@nyxcraft.co.kr</a></p>
+    <p>이 사이트는 방문 통계 분석을 위해 Google 애널리틱스(쿠키)를 사용합니다.</p>
+    <p>© 2026 Nyxcraft</p>
+  </footer>
+</main>
+</body>
+</html>
