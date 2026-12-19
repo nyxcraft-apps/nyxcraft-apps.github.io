@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nyxcraft.co.kr/</loc></url>
+  <url><loc>https://nyxcraft.co.kr/outsideweather/</loc></url>
+  <url><loc>https://nyxcraft.co.kr/yipdoku/</loc></url>
+  <url><loc>https://nyxcraft.co.kr/star-bricks/</loc></url>
+  <url><loc>https://nyxcraft.co.kr/todaysmind/</loc></url>
+  <url><loc>https://nyxcraft.co.kr/immunecombat/</loc></url>
   <url><loc>https://nyxcraft.co.kr/todaysmind/privacy.html</loc></url>
   <url><loc>https://nyxcraft.co.kr/outsideweather/privacy.html</loc></url>
   <url><loc>https://nyxcraft.co.kr/immunecombat/privacy.html</loc></url>

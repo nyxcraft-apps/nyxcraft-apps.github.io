@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yipdoku 강아지 스도쿠 퍼즐 - 규칙, 푸는 법, 공략</title>
+<meta name="description" content="가로줄·세로줄·색깔 구역마다 강아지를 한 마리씩 놓는 로직 퍼즐 Yipdoku. 규칙과 푸는 요령, 2,500개 레벨, 24견종 컬렉션, 오늘의 산책을 소개해요.">
+<link rel="canonical" href="https://nyxcraft.co.kr/yipdoku/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nyxcraft">
+<meta property="og:title" content="Yipdoku 강아지 스도쿠 퍼즐 - 규칙, 푸는 법, 공략">
+<meta property="og:description" content="가로줄·세로줄·색깔 구역마다 강아지를 한 마리씩 놓는 로직 퍼즐 Yipdoku. 규칙과 푸는 요령, 2,500개 레벨, 24견종 컬렉션, 오늘의 산책을 소개해요.">
+<meta property="og:url" content="https://nyxcraft.co.kr/yipdoku/">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/pcsb/AEecphbsfV2mungkZEavIx46s4XTkB3WF9S8rUAnsoNgL7TvoNB28DdWcfoLvcaUd5vpaZtTIXkGGMrIM0jXY7U6GT2AcdcZI_o=w512">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="https://play-lh.googleusercontent.com/pcsb/AEecphbsfV2mungkZEavIx46s4XTkB3WF9S8rUAnsoNgL7TvoNB28DdWcfoLvcaUd5vpaZtTIXkGGMrIM0jXY7U6GT2AcdcZI_o=w64">
+<style>
+  :root { --bg:#faf8f5; --card:#fff; --text:#2b2a33; --muted:#6d6b78; --accent:#5b4b8a; --line:#e8e4ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#15141c; --card:#1f1d29; --text:#ece9f3; --muted:#a6a2b4; --accent:#b3a4e6; --line:#2e2b3b; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; line-height:1.65; word-break:keep-all; overflow-wrap:break-word; }
+  main { max-width:720px; margin:0 auto; padding:16px 16px 32px; }
+  nav.crumb { font-size:13px; color:var(--muted); margin-bottom:16px; }
+  nav.crumb a { color:var(--accent); text-decoration:none; }
+  .head { display:flex; gap:16px; align-items:center; margin-bottom:12px; }
+  .head img { width:84px; height:84px; border-radius:20px; flex:none; border:1px solid var(--line); }
+  h1 { font-size:24px; line-height:1.35; margin:0; letter-spacing:-0.3px; }
+  .cat { color:var(--muted); font-size:14px; margin:4px 0 0; }
+  .lead { font-size:16px; }
+  h2 { font-size:19px; margin:32px 0 10px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:700; font-size:15px; background:var(--accent); color:#fff; }
+  @media (prefers-color-scheme: dark) { .btn { color:#15141c; } }
+  .shots { display:flex; gap:10px; overflow-x:auto; padding-bottom:6px; scroll-snap-type:x mandatory; }
+  .shots img { height:360px; width:auto; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; flex:none; background:var(--card); }
+  .feat { display:grid; gap:10px; }
+  .feat section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .feat h3 { margin:0 0 4px; font-size:16px; }
+  .feat p { margin:0; color:var(--muted); font-size:15px; }
+  ul.guide { padding-left:20px; } ul.guide li { margin-bottom:8px; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-bottom:8px; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { margin:8px 0 0; color:var(--muted); }
+  .en { color:var(--muted); font-size:14px; }
+  .others { display:flex; flex-wrap:wrap; gap:8px; }
+  .others a { border:1px solid var(--line); border-radius:999px; padding:6px 12px; text-decoration:none; color:var(--text); font-size:14px; background:var(--card); }
+  footer { color:var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:36px; padding-top:12px; }
+  footer a { color:var(--accent); }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Yipdoku", "alternateName": "Yipdoku: Puppy Sudoku Puzzle", "operatingSystem": "Android", "applicationCategory": "GameApplication", "description": "가로줄·세로줄·색깔 구역마다 강아지를 한 마리씩 놓는 로직 퍼즐 Yipdoku. 규칙과 푸는 요령, 2,500개 레벨, 24견종 컬렉션, 오늘의 산책을 소개해요.", "url": "https://nyxcraft.co.kr/yipdoku/", "image": "https://play-lh.googleusercontent.com/pcsb/AEecphbsfV2mungkZEavIx46s4XTkB3WF9S8rUAnsoNgL7TvoNB28DdWcfoLvcaUd5vpaZtTIXkGGMrIM0jXY7U6GT2AcdcZI_o=w512", "installUrl": "https://play.google.com/store/apps/details?id=com.nyxcraft.yipdoku", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "Nyxcraft", "url": "https://nyxcraft.co.kr/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "스도쿠와 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "숫자 대신 강아지를 놓고, 줄과 열뿐 아니라 색깔 구역까지 따져요. 강아지끼리 대각선으로도 닿으면 안 된다는 규칙이 하나 더 있어요."}}, {"@type": "Question", "name": "무료인가요? 로그인해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "무료로 받을 수 있고, 로그인은 선택이에요. 로그인하지 않아도 모든 기능을 쓸 수 있어요."}}, {"@type": "Question", "name": "어떤 언어를 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한국어, 영어, 일본어를 지원해요."}}, {"@type": "Question", "name": "누구에게 맞나요?", "acceptedAnswer": {"@type": "Answer", "text": "10대와 성인을 위한 두뇌 로직 퍼즐이에요. 짧게 한 판씩 집중하고 싶은 분께 추천해요."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nyxcraft", "item": "https://nyxcraft.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "Yipdoku", "item": "https://nyxcraft.co.kr/yipdoku/"}]}]</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZYHGW5R08"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NZYHGW5R08');
+</script>
+</head>
+<body>
+<main>
+  <nav class="crumb"><a href="../">Nyxcraft</a> › Yipdoku</nav>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbsfV2mungkZEavIx46s4XTkB3WF9S8rUAnsoNgL7TvoNB28DdWcfoLvcaUd5vpaZtTIXkGGMrIM0jXY7U6GT2AcdcZI_o=w168" width="84" height="84" alt="Yipdoku 앱 아이콘">
+    <div>
+      <h1>Yipdoku: 강아지 스도쿠 퍼즐 규칙과 푸는 법</h1>
+      <p class="cat">퍼즐 게임 · Android · 무료</p>
+    </div>
+  </div>
+  <p class="lead">Yipdoku는 스도쿠처럼 규칙은 단순하지만 판이 커질수록 깊은 추론이 필요한 배치 퍼즐이에요. 가로줄, 세로줄, 같은 색 구역마다 강아지를 정확히 한 마리씩 놓으면 돼요. 출퇴근길이나 쉬는 시간에 한 판씩, 차분하게 집중력을 기르기 좋아요.</p>
+  <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.nyxcraft.yipdoku&amp;hl=ko">Google Play에서 무료로 받기</a></p>
+
+  <h2>스크린샷</h2>
+  <div class="shots">
+    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbbr1uIbGKoJk18w3uNp_4DRQVYgy6pue-pweW6ycwZK_tRDJut0pC8J_E0iNYo5br1MvybdB_9XprYDK6EkMB9ON0YyFg=w360" loading="lazy" alt="Yipdoku 스크린샷 1" height="360">
+    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYwdUEW7ekmfUrf9hynze1hSw9EZwgQHENXUKTbfrvZkptJW9SNTTX0QfTFhwsQwrSaQnSPS9_OJCLUBTrOQg__mSQ8njo=w360" loading="lazy" alt="Yipdoku 스크린샷 2" height="360">
+    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphakWz_lLMUBaofOQhnZAFsZaLToZV4zmObTDoucCHuR1Mekyo77CvrCJ2EGEcsVDs3PwZOqJzpF3YMcBetUj3xrd9xDeR0y=w360" loading="lazy" alt="Yipdoku 스크린샷 3" height="360">
+    <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaBOXWeIGjHZEloocdWBYkJd26Acp7aR6dwQHQi1K_VbkzPgYR-JTXQGXYondVQ23PpAJoCfKTF7vmVc8ZSposi6Hr_YZ4=w360" loading="lazy" alt="Yipdoku 스크린샷 4" height="360">
+  </div>
+
+  <h2>주요 기능</h2>
+  <div class="feat">
+    <section><h3>2,500개 레벨</h3><p>5×5부터 11×11까지 단계적으로 어려워지는 판. 10레벨마다 고난도 보스 퍼즐이 있고, 공원, 벚꽃길, 항구 마을, 한옥 마을, 온천 마을 등 약 20곳의 테마 배경과 배경음악이 있어요.</p></section>
+    <section><h3>매일 새로운 &#x27;오늘의 산책&#x27;</h3><p>하루 한 판, 모든 플레이어가 같은 퍼즐에 도전해요. 기록 타이머와 연속 플레이 보너스가 있어요.</p></section>
+    <section><h3>24견종 컬렉션</h3><p>프렌치 불독, 골든 리트리버, 웰시 코기, 포메라니안, 말티즈, 비숑, 진돗개, 삽살개, 시바견, 아키타견, 카이견까지. 레벨을 진행하며 도감을 완성해요.</p></section>
+    <section><h3>마당 꾸미기</h3><p>모은 강아지들이 지내는 마당을 가구와 장식으로 꾸밀 수 있어요.</p></section>
+    <section><h3>산책 리그 &amp; 전국 순위</h3><p>루키부터 레전드까지 8단계 리그와 Google Play 게임즈 리더보드. 로그인하지 않아도 모든 기능을 쓸 수 있어요.</p></section>
+    <section><h3>힌트 아이템</h3><p>&#x27;킁킁&#x27;은 강아지가 들어갈 수 없는 칸을 표시하고, &#x27;이리 와!&#x27;는 정답 위치에 강아지 한 마리를 놓아 줘요.</p></section>
+  </div>
+
+  <h2>규칙과 푸는 요령</h2>
+  <ul class="guide">
+    <li><b>규칙 1</b>: 가로줄마다 강아지 한 마리.</li>
+    <li><b>규칙 2</b>: 세로줄마다 강아지 한 마리.</li>
+    <li><b>규칙 3</b>: 같은 색 구역마다 강아지 한 마리.</li>
+    <li><b>규칙 4</b>: 강아지끼리는 대각선으로도 맞닿을 수 없어요.</li>
+    <li><b>요령 1, 작은 구역부터</b>: 칸이 1~2개뿐인 색 구역은 강아지가 들어갈 자리가 거의 정해져 있어요. 여기서 시작하세요.</li>
+    <li><b>요령 2, 한 줄에 갇힌 구역</b>: 어떤 색 구역이 한 가로줄(또는 세로줄) 안에만 있으면 그 줄의 강아지는 반드시 그 구역에 들어가요. 그 줄의 다른 칸은 모두 지울 수 있어요.</li>
+    <li><b>요령 3, 주변 8칸 지우기</b>: 강아지를 하나 놓으면 같은 줄, 같은 열, 같은 구역, 그리고 둘레 8칸에는 다른 강아지가 올 수 없어요. 바로 표시해 두면 다음 수가 보여요.</li>
+    <li><b>요령 4, 막히면 '킁킁'</b>: 추론이 막힐 때 '킁킁' 힌트로 못 들어가는 칸을 확인하면 정답 칸을 직접 받는 것보다 실력이 늘어요.</li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <details><summary>스도쿠와 무엇이 다른가요?</summary><p>숫자 대신 강아지를 놓고, 줄과 열뿐 아니라 색깔 구역까지 따져요. 강아지끼리 대각선으로도 닿으면 안 된다는 규칙이 하나 더 있어요.</p></details>
+  <details><summary>무료인가요? 로그인해야 하나요?</summary><p>무료로 받을 수 있고, 로그인은 선택이에요. 로그인하지 않아도 모든 기능을 쓸 수 있어요.</p></details>
+  <details><summary>어떤 언어를 지원하나요?</summary><p>한국어, 영어, 일본어를 지원해요.</p></details>
+  <details><summary>누구에게 맞나요?</summary><p>10대와 성인을 위한 두뇌 로직 퍼즐이에요. 짧게 한 판씩 집중하고 싶은 분께 추천해요.</p></details>
+
+  <p style="margin-top:24px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nyxcraft.yipdoku&amp;hl=ko">Yipdoku 설치하기</a></p>
+
+  <h2 lang="en">Yipdoku: Puppy Sudoku Puzzle</h2>
+  <p class="en" lang="en">Yipdoku is a logic puzzle where you place exactly one puppy in every row, every column and every colored area, with no two puppies touching, even diagonally. 2,500 levels from 5×5 to 11×11, a Daily Walk puzzle, 24 dog breeds to collect and a yard to decorate. Available in Korean, English and Japanese. <a href="https://play.google.com/store/apps/details?id=com.nyxcraft.yipdoku&amp;hl=en">Get it on Google Play</a></p>
+
+  <h2>Nyxcraft의 다른 앱</h2>
+  <div class="others">
+    <a href="../outsideweather/">바깥날씨</a>
+    <a href="../star-bricks/">별빛 벽돌깨기</a>
+    <a href="../todaysmind/">위로명언 - 오늘의 마음</a>
+    <a href="../immunecombat/">면역 특공대</a>
+  </div>
+
+  <footer>
+    <p><a href="../">Nyxcraft</a> · <a href="../yipdoku/privacy.html">개인정보처리방침</a> · 문의 <a href="mailto:contact@nyxcraft.co.kr">contact@nyxcraft.co.kr</a></p>
+    <p>이 사이트는 방문 통계 분석을 위해 Google 애널리틱스(쿠키)를 사용합니다.</p>
+    <p>© 2026 Nyxcraft</p>
+  </footer>
+</main>
+</body>
+</html>
